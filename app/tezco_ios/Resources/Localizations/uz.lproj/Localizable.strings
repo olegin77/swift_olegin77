@@ -1,0 +1,295 @@
+/* Language Selection */
+"select_language" = "Tilni tanlang";
+"continue" = "Davom etish";
+
+/* Onboarding */
+"onboarding_title_1" = "Har bir to'lovdan foyda oling";
+"onboarding_subtitle_1" = "Kriptovalyuta bilan to'lang va hisobingizga 10% gacha cashback oling.";
+"onboarding_title_2" = "Kripto moliyangizni oson boshqaring";
+"onboarding_subtitle_2" = "Hammasi bitta ilovada: o'tkazmalar, balans, xaridlar va cashback.";
+"onboarding_title_3" = "Har bir to'lovdan foyda oling";
+"onboarding_subtitle_3" = "Kriptovalyuta bilan to'lang va hisobingizga 10% gacha cashback oling.";
+"get_started" = "Boshlash";
+"next" = "Keyingi";
+
+/* Login */
+"welcome_back" = "Xush kelibsiz";
+"create_account" = "Hisob yaratish";
+"login_with_phone" = "Telefon raqamingiz bilan kirish";
+"register_with_phone" = "Telefon raqamingiz bilan ro'yxatdan o'tish";
+"phone_number" = "Telefon raqami";
+"login" = "Kirish";
+"dont_have_account" = "Hisobingiz yo'qmi? Ro'yxatdan o'ting";
+"already_have_account" = "Allaqachon hisobingiz bormi? Kirish";
+"terms_agreement" = "Foydalanish shartlari va Maxfiylik siyosatiga roziman";
+
+/* OTP */
+"enter_otp" = "Kodni kiriting";
+"otp_description" = "Tasdiqlash kodini telefon raqamingizga yubordik";
+"resend_code" = "Kodni qayta yuborish";
+
+/* Password */
+"create_password" = "Parol yarating";
+"enter_password" = "Parolni kiriting";
+"password_requirements" = "Parol kamida 8 belgidan iborat bo'lishi kerak";
+"confirm_password" = "Parolni tasdiqlang";
+
+/* PIN */
+"create_pin" = "PIN yarating";
+"enter_pin" = "PIN kiriting";
+"confirm_pin" = "PIN ni tasdiqlang";
+
+/* Common */
+"error" = "Xato";
+"ok" = "OK";
+"cancel" = "Bekor qilish";
+"common.clear" = "Tozalash";
+
+/* Home */
+"home.greetingMorning" = "Xayrli kun";
+"home.greetingWelcome" = "Xush kelibsiz";
+"home.addCard" = "Karta qo'shish";
+"home.usdtBalance" = "USDT balansi";
+"home.myCards" = "Mening kartalarim";
+"home.cardsSection" = "Kartalar";
+"home.cashback" = "Keshbek";
+"home.mobilePayment" = "Mobil to'lov";
+"home.utilities" = "Kommunal to'lovlar";
+"home.transactionHistory" = "Tranzaksiyalar tarixi";
+"profile.settings" = "Sozlamalar";
+"home.availableBalance" = "Mavjud balans";
+"home.totalBalance" = "Umumiy balans";
+"home.cashbackPromo" = "Kriptovalyuta bilan to'lang va to'lov summasining 10% gacha keshbek oling";
+"home.myBalances" = "Mening balanslarim";
+"home.wallets" = "Hamyonlar";
+"home.noCards" = "Kartalar hali qo'shilmagan";
+"home.noWallets" = "Hamyonlar hali ulanmagan";
+"home.tronWallet" = "TRON Hamyon";
+"home.addCardOrWallet" = "Karta yoki hamyon qo'shish";
+"home.addCardOrWalletSubtitle" = "Nima qo'shmoqchi ekanligingizni tanlang";
+"home.forToday" = "bugun uchun";
+"home.addCardSubtitle" = "To'lov va chiqarish uchun bank kartasini ulang";
+"home.addWalletSubtitle" = "Aktivlaringizni boshqarish uchun hamyon yarating";
+"home.cardDetails" = "Karta ma'lumotlari";
+"home.cardDetailsSubtitle" = "Kartani ulash uchun ma'lumotlarini kiriting";
+"home.cardNumber" = "Karta raqami";
+"home.cardExpiry" = "Amal qilish muddati (oy va yil)";
+"home.cardNumberEmpty" = "Karta raqamini kiriting.";
+"home.cardNumberInvalid" = "Iltimos, to'g'ri karta raqamini kiriting.";
+"home.cardVendorInvalid" = "Faqat Uzcard va Humo kartalari qabul qilinadi.";
+"home.cardholderName" = "Karta egasining ismi";
+"home.cardholderNamePlaceholder" = "Kartadagi ism";
+"home.cardholderNameEmpty" = "Karta egasining ismini kiriting.";
+"home.cardExpired" = "Bu kartaning muddati tugagan.";
+"home.walletType" = "Hamyon turi";
+"home.walletName" = "Hamyon nomi";
+"home.walletNamePlaceholder" = "Hamyon nomini kiriting";
+"home.currency" = "Valyuta";
+"home.walletNameEmpty" = "Iltimos, hamyon nomini kiriting.";
+"home.noCardsSubtitle" = "To'lov va mablag' chiqarish uchun karta qo'shing.";
+"home.noWalletsSubtitle" = "TRON hamyoningiz sozlanganidan keyin bu yerda ko'rinadi.";
+"home.addWallet" = "Hamyon qo'shish";
+
+/* Fill Card / Replenishment */
+"fill.card.title" = "Kartani to'ldirish";
+"fill.card.from" = "Qaysi kartadan";
+"fill.card.to" = "Qaysi kartaga";
+"fill.card.balance" = "Balans";
+"fill.card.select" = "Kartani tanlang";
+"fill.card.fromLabel" = "Qayerdan";
+"fill.card.fromPlaceholder" = "Manba kartani tanlang";
+"fill.card.amount" = "Summa";
+"fill.card.amountPlaceholder" = "Summani kiriting";
+"fill.card.commissionNote" = "O'z kartalaringiz orasida o'tkazma uchun komissiya yo'q";
+"fill.card.limitNote" = "O'tkazma limiti: kuniga 10 000 000 so'm";
+"fill.card.commission" = "Komissiya";
+"fill.card.totalInfo" = "Jami summa kartangizdan yechiladi";
+"fill.card.button" = "To'ldirish";
+"fill.card.selectCard" = "Kartani tanlang";
+
+/* Card Detail */
+"card.detail.title" = "Mening kartam";
+"card.detail.balance" = "Balans";
+"card.detail.buyUsdt" = "USDT sotib olish";
+"card.detail.transfer" = "O'tkazma";
+"card.detail.cardData" = "Karta ma'lumotlari";
+"card.detail.cardDataSubtitle" = "Raqam, amal qilish muddati va kod";
+"card.detail.freeze" = "Kartani muzlatish";
+"card.detail.freezeOn" = "Yoqilgan";
+"card.detail.freezeOff" = "O'chirilgan";
+"card.detail.transactionHistory" = "Operatsiyalar tarixi";
+"card.detail.faq" = "Savol va javoblar";
+"card.detail.requisites" = "Karta hisobi rekvizitlari";
+"card.detail.deleteCard" = "Kartani o'chirish";
+
+/* Crypto */
+"crypto.exchange" = "Almashish";
+"crypto.buy" = "Kripto sotib olish";
+"crypto.send" = "Yuborish";
+"crypto.swap" = "Almashish";
+"crypto.history" = "Tranzaksiya tarixi";
+"crypto.quickActions" = "Tezkor amallar";
+"crypto.recentTransactions" = "So'nggi tranzaksiyalar";
+"crypto.noTransactions" = "Tranzaksiyalar yo'q";
+"crypto.noTransactionsSubtitle" = "Tranzaksiyalar tarixi shu yerda ko'rinadi";
+
+/* KYC */
+"kyc.completeToAccess" = "Barcha funksiyalardan foydalanish uchun KYC dan o'ting";
+"kyc.complete" = "KYC ni to'ldiring";
+
+/* Profile */
+"profileScreen.title" = "Profil";
+
+/* Tabs */
+"tabs.home" = "Bosh sahifa";
+"tabs.transfers" = "O'tkazmalar";
+"tabs.scan" = "Skaner";
+"tabs.crypto" = "Kripto";
+"tabs.profile" = "Profil";
+"tabs.trading" = "Savdo";
+
+/* Scan */
+"scan_qr_code" = "QR-kodni skanerlash";
+"scan_placeholder" = "Kamerani QR-kodga qarating";
+"scanned_code" = "Skanerlangan kod";
+
+/* Invest */
+"invest.segmentInvests" = "Investitsiyalar";
+"invest.segmentTradings" = "Savdo";
+"invest.tradingsComingSoon" = "Savdo tez kunda";
+
+"error.accountNotActivated" = "Hisob hali faollashtirilmagan";
+
+/* Transfers */
+"transfers.title" = "Yechish";
+"transfers.quickTransfer" = "Tezkor o'tkazma";
+"transfers.sendMoney" = "Pul yuborish";
+"transfers.toBankAccount" = "Bank hisobiga";
+"transfers.request" = "So'rov";
+"transfers.fromContact" = "Kontaktdan";
+"transfers.recent" = "So'nggi oluvchilar";
+"transfers.noRecipients" = "Oluvchilar yo'q";
+"transfers.noRecipientsSubtitle" = "So'nggi o'tkazma oluvchilar shu yerda ko'rinadi";
+"transfers.internal" = "Ichki";
+"transfers.international" = "Xalqaro";
+
+/* Search */
+"search" = "Qidiruv";
+"search.placeholder" = "Qidirish uchun yozing";
+"search.prompt" = "Qidirish...";
+"search.resultsFor" = "Natijalar";
+
+/* Notifications */
+"notifications" = "Bildirishnomalar";
+"notifications.empty" = "Bildirishnomalar yo'q";
+
+/* Personal Data */
+"personal_data" = "Shaxsiy ma'lumotlar";
+"personal_data_title" = "Shaxsiy ma'lumotlaringizni to'ldiring";
+"submit" = "Yuborish";
+"back_to_login" = "Kirish sahifasiga qaytish";
+"invalid_email" = "Noto'g'ri email formati";
+"invalid_date" = "Noto'g'ri sana formati";
+"invalid_passport" = "Noto'g'ri pasport formati (2 harf + 7 raqam)";
+"select_date" = "Sanani tanlang";
+"done" = "Tayyor";
+
+/* Appearance */
+"appearance.title" = "Ilova rejimi";
+"appearance.system" = "Tizim";
+"appearance.light" = "Yorug'";
+"appearance.dark" = "Qorong'u";
+
+/* Crypto tab additional */
+"crypto.more" = "Hammasi";
+"crypto.historyEmpty" = "Tranzaksiyalar yo'q";
+"crypto.historyLoading" = "Yuklanmoqda...";
+"crypto.today" = "Bugun";
+"crypto.yesterday" = "Kecha";
+"crypto.walletTopUp" = "Hamyon to'ldirish";
+"crypto.transferToTronWallet" = "TRON ga o'tkazma";
+"crypto.transferToCard" = "Kartaga o'tkazma";
+"crypto.transferTronToCard" = "TRON → Karta";
+"crypto.transferCardToTron" = "Karta → TRON";
+"crypto.invest" = "Investitsiya";
+"crypto.trading" = "Savdo";
+
+/* Exchange / Swap */
+"exchange.fromLabel" = "Kimdan";
+"exchange.selectType" = "To'lov usulini tanlang";
+"exchange.senderWallet" = "TRON Hamyon";
+"exchange.senderCard" = "Bank kartasi";
+"exchange.loading" = "Yuklanmoqda...";
+"exchange.loadingBalance" = "Balans yuklanmoqda...";
+"exchange.balance" = "Balans";
+"exchange.cardNumber" = "Karta raqami";
+"exchange.amount" = "Miqdor";
+"exchange.enterAmount" = "Miqdorni kiriting";
+"exchange.expiryDate" = "Amal qilish muddati";
+"exchange.receiverWalletAddress" = "TRON hamyon manzili";
+"exchange.walletAddressPlaceholder" = "Hamyon manzilini kiriting";
+"exchange.selectSenderFirst" = "Avval to'lov usulini tanlang";
+"exchange.continue" = "Davom etish";
+"exchange.successTitle" = "O'tkazma yuborildi";
+"exchange.successDesc" = "O'tkazmangiz muvaffaqiyatli yuborildi.";
+"exchange.useMyWalletOn" = "Mening hamyonim ishlatilmoqda";
+"exchange.useMyWalletOff" = "Mening hamyonimdan foydalanish";
+"exchange.invalidAmount" = "To'g'ri miqdorni kiriting";
+"exchange.walletAddressRequired" = "Hamyon manzili talab qilinadi";
+"exchange.noWallet" = "TRON hamyon topilmadi";
+"exchange.transferFailed" = "O'tkazma amalga oshmadi. Qayta urinib ko'ring.";
+
+/* Trading Orders */
+"trading.orders.title" = "Orderlar";
+"trading.orders.history" = "Orderlar tarixi";
+"trading.orders.empty" = "Orderlar yo'q";
+"trading.orders.from" = "Dan";
+"trading.orders.to" = "Ga";
+"trading.orders.amount" = "Miqdor";
+"trading.orders.available" = "Mavjud";
+"trading.orders.insufficient_balance" = "Mablag' yetarli emas";
+"trading.orders.price" = "Limit narxi";
+"trading.orders.place" = "Order joylash";
+"trading.orders.direction" = "Order turi";
+"trading.orders.buy" = "Sotib olish";
+"trading.orders.sell" = "Sotish";
+"trading.orders.detail.title" = "Order tafsilotlari";
+"trading.orders.detail.from" = "Dan";
+"trading.orders.detail.to" = "Ga";
+"trading.orders.detail.limitPrice" = "Limit narxi";
+"trading.orders.detail.resultingAmount" = "Natija miqdori";
+"trading.orders.detail.resultingPrice" = "Natija narxi";
+"trading.orders.detail.createdAt" = "Yaratildi";
+"trading.orders.detail.updatedAt" = "Yangilandi";
+"trading.orders.detail.cancelReason" = "Bekor qilish sababi";
+"trading.orders.detail.delete" = "Orderni bekor qilish";
+"status_description" = "Status tavsifi";
+
+/* Profile */
+"profile.account" = "Hisob";
+"profile.support" = "Yordam";
+"profile.logout" = "Chiqish";
+"profile.logoutConfirm" = "Chiqishni tasdiqlaysizmi?";
+"profile.kycVerification" = "KYC tekshiruv";
+"profile.kycVerified" = "Tasdiqlangan";
+"profile.kycNotVerified" = "Tasdiqlanmagan";
+"profile.security" = "Xavfsizlik va kirish";
+"profile.securitySubtitle" = "Parol va xavfsizlikni boshqarish";
+"profile.switchAccount" = "Hisobni almashtirish";
+"profile.switchAccountSubtitle" = "Boshqa hisobga o'tish";
+"profile.notifications" = "Bildirishnomalar";
+"profile.notificationsSubtitle" = "Ilova bildirishnomalarini olish";
+"profile.language" = "Til";
+"profile.languageSubtitle" = "Ilova tilini o'zgartirish";
+"profile.faq" = "FAQ";
+"profile.faqSubtitle" = "Ko'p so'raladigan savollar";
+"profile.privacy" = "Maxfiylik siyosati";
+"profile.privacySubtitle" = "Maxfiylik siyosatimizni o'qing";
+
+/* Common */
+"common.max" = "Maks";
+"common.showBalances" = "Balanslarni ko'rsatish";
+"crypto.cvv" = "CVV";
+
+/* Home */
+"home.cashbackPromoPrefix" = "Kripto bilan to'lang — keshbek oling ";

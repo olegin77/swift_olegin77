@@ -1,0 +1,74 @@
+{
+  "$comment": "iOS Swift Build v1.0 — installed to ~/.claude/settings.json. Model doctrine: Fable 5 default (orchestrate+verify), Opus 4.8 fallback+executor.",
+  "model": "claude-fable-5",
+  "fallbackModel": ["claude-opus-4-8"],
+  "respectGitignore": true,
+  "cleanupPeriodDays": 30,
+  "enableAllProjectMcpServers": true,
+  "permissions": {
+    "allow": [
+      "Bash(xcodebuild:*)",
+      "Bash(xcrun:*)",
+      "Bash(xcrun simctl:*)",
+      "Bash(swift:*)",
+      "Bash(swiftlint:*)",
+      "Bash(swiftformat:*)",
+      "Bash(open -a Xcode:*)",
+      "Bash(brew install swiftlint)",
+      "Bash(brew install swiftformat)",
+      "Bash(xcodegen:*)",
+      "Bash(fastlane:*)"
+    ],
+    "deny": [
+      "Read(~/.ssh/**)",
+      "Read(~/.aws/**)",
+      "Read(~/.gnupg/**)",
+      "Read(**/*.p8)",
+      "Read(**/*.p12)",
+      "Read(**/*.cer)",
+      "Read(**/*.mobileprovision)",
+      "Read(**/.env)",
+      "Read(**/GoogleService-Info.plist)",
+      "Write(**/*.p8)",
+      "Write(**/*.p12)",
+      "Write(**/*.mobileprovision)",
+      "Edit(**/*.pbxproj)",
+      "Bash(git push --force*)",
+      "Bash(git push -f*)",
+      "Bash(rm -rf /*)"
+    ]
+  },
+  "enabledPlugins": {
+    "ui-ux-pro-max@ui-ux-pro-max-skill": true,
+    "context7@claude-plugins-official": true,
+    "figma@claude-plugins-official": true,
+    "playwright@claude-plugins-official": true,
+    "compound-engineering@compound-engineering-plugin": true,
+    "coderabbit@claude-plugins-official": true,
+    "semgrep@claude-plugins-official": true
+  },
+  "hooks": {
+    "SessionStart": [
+      { "hooks": [ { "type": "command", "command": "node \"$HOME/.claude/hooks/ios-session-kickoff.js\"", "timeout": 6 } ] }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Read|Edit|Write|Bash",
+        "hooks": [ { "type": "command", "command": "python3 \"$HOME/.claude/hooks/ios-secret-guard.py\"", "timeout": 5 } ]
+      },
+      {
+        "matcher": "Write|Edit",
+        "hooks": [ { "type": "command", "command": "node \"$HOME/.claude/hooks/ios-design-first.js\"", "timeout": 5 } ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "hooks": [ { "type": "command", "command": "node \"$HOME/.claude/hooks/ios-post-edit-lint.js\"", "timeout": 30 } ]
+      }
+    ],
+    "Stop": [
+      { "hooks": [ { "type": "command", "command": "node \"$HOME/.claude/hooks/ios-verify-before-stop.js\"", "timeout": 12 } ] }
+    ]
+  }
+}

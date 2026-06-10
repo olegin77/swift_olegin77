@@ -1,0 +1,295 @@
+/* Language Selection */
+"select_language" = "Select Language";
+"continue" = "Continue";
+
+/* Onboarding */
+"onboarding_title_1" = "Get benefit from every payment";
+"onboarding_subtitle_1" = "Pay with cryptocurrency and get up to 10% cashback to your account.";
+"onboarding_title_2" = "Manage your crypto finances easily";
+"onboarding_subtitle_2" = "Everything in one app: transfers, balance, purchases and cashback.";
+"onboarding_title_3" = "Get benefit from every payment";
+"onboarding_subtitle_3" = "Pay with cryptocurrency and get up to 10% cashback to your account.";
+"get_started" = "Get Started";
+"next" = "Next";
+
+/* Login */
+"welcome_back" = "Welcome back";
+"create_account" = "Create account";
+"login_with_phone" = "Login with your phone number";
+"register_with_phone" = "Register with your phone number";
+"phone_number" = "Phone number";
+"login" = "Login";
+"dont_have_account" = "Don't have an account? Register";
+"already_have_account" = "Already have an account? Login";
+"terms_agreement" = "I agree with the Terms of Service and Privacy Policy";
+
+/* OTP */
+"enter_otp" = "Enter code";
+"otp_description" = "We sent a verification code to your phone number";
+"resend_code" = "Resend code";
+
+/* Password */
+"create_password" = "Create password";
+"enter_password" = "Enter password";
+"password_requirements" = "Password must be at least 8 characters";
+"confirm_password" = "Confirm password";
+
+/* PIN */
+"create_pin" = "Create PIN";
+"enter_pin" = "Enter PIN";
+"confirm_pin" = "Confirm PIN";
+
+/* Common */
+"error" = "Error";
+"ok" = "OK";
+"cancel" = "Cancel";
+"common.clear" = "Clear";
+
+/* Home */
+"home.greetingMorning" = "Good morning";
+"home.greetingWelcome" = "Welcome back";
+"home.addCard" = "Add Card";
+"home.usdtBalance" = "USDT Balance";
+"home.myCards" = "My Cards";
+"home.cardsSection" = "Cards";
+"home.cashback" = "Cashback";
+"home.mobilePayment" = "Mobile payment";
+"home.utilities" = "Utilities payment";
+"home.transactionHistory" = "Transaction history";
+"profile.settings" = "Settings";
+"home.availableBalance" = "Available Balance";
+"home.totalBalance" = "Total balance";
+"home.cashbackPromo" = "Pay with cryptocurrency and get cashback up to 10% of the payment amount";
+"home.myBalances" = "My Balances";
+"home.wallets" = "Wallets";
+"home.noCards" = "No cards added yet";
+"home.noWallets" = "No wallets connected yet";
+"home.tronWallet" = "TRON Wallet";
+"home.addCardOrWallet" = "Add Card or Wallet";
+"home.addCardOrWalletSubtitle" = "Choose what you want to add";
+"home.forToday" = "for today";
+"home.addCardSubtitle" = "Link a bank card to pay and withdraw";
+"home.addWalletSubtitle" = "Create a wallet to manage your assets";
+"home.cardDetails" = "Card details";
+"home.cardDetailsSubtitle" = "Enter your card information to link it";
+"home.cardNumber" = "Card number";
+"home.cardExpiry" = "Expiry date (month & year)";
+"home.cardNumberEmpty" = "Please enter card number.";
+"home.cardNumberInvalid" = "Please enter a valid card number.";
+"home.cardVendorInvalid" = "Only Uzcard and Humo cards are supported.";
+"home.cardholderName" = "Cardholder name";
+"home.cardholderNamePlaceholder" = "Name on card";
+"home.cardholderNameEmpty" = "Please enter the cardholder name.";
+"home.cardExpired" = "This card has already expired.";
+"home.walletType" = "Wallet type";
+"home.walletName" = "Wallet name";
+"home.walletNamePlaceholder" = "Enter wallet name";
+"home.currency" = "Currency";
+"home.walletNameEmpty" = "Please enter a wallet name.";
+"home.noCardsSubtitle" = "Add a card to pay and withdraw easily.";
+"home.noWalletsSubtitle" = "Your TRON wallet will appear here once set up.";
+"home.addWallet" = "Add Wallet";
+
+/* Fill Card / Replenishment */
+"fill.card.title" = "Replenishment";
+"fill.card.from" = "From card";
+"fill.card.to" = "To card";
+"fill.card.balance" = "Balance";
+"fill.card.select" = "Select card";
+"fill.card.fromLabel" = "From";
+"fill.card.fromPlaceholder" = "Select source card";
+"fill.card.amount" = "Amount";
+"fill.card.amountPlaceholder" = "Enter amount";
+"fill.card.commissionNote" = "No commission for transfers between your cards";
+"fill.card.limitNote" = "Transfer limit: up to 10 000 000 UZS per day";
+"fill.card.commission" = "Commission";
+"fill.card.totalInfo" = "Total amount will be debited from your card";
+"fill.card.button" = "Fill";
+"fill.card.selectCard" = "Select card";
+
+/* Card Detail */
+"card.detail.title" = "My Card";
+"card.detail.balance" = "Balance";
+"card.detail.buyUsdt" = "Buy USDT";
+"card.detail.transfer" = "Transfer";
+"card.detail.cardData" = "Card data";
+"card.detail.cardDataSubtitle" = "Number, expiry date and code";
+"card.detail.freeze" = "Card freeze";
+"card.detail.freezeOn" = "Enabled";
+"card.detail.freezeOff" = "Disabled";
+"card.detail.transactionHistory" = "Transaction history";
+"card.detail.faq" = "Q&A";
+"card.detail.requisites" = "Card account requisites";
+"card.detail.deleteCard" = "Delete card";
+
+/* Crypto */
+"crypto.exchange" = "Exchange";
+"crypto.buy" = "Buy crypto";
+"crypto.send" = "Send";
+"crypto.swap" = "Swap";
+"crypto.history" = "Transaction history";
+"crypto.quickActions" = "Quick Actions";
+"crypto.recentTransactions" = "Recent Transactions";
+"crypto.noTransactions" = "No Transactions";
+"crypto.noTransactionsSubtitle" = "Your transaction history will appear here";
+
+/* KYC */
+"kyc.completeToAccess" = "Complete KYC to access all features";
+"kyc.complete" = "Complete KYC";
+
+/* Profile */
+"profileScreen.title" = "Profile";
+
+/* Tabs */
+"tabs.home" = "Home";
+"tabs.transfers" = "Transfers";
+"tabs.scan" = "Scan";
+"tabs.crypto" = "Crypto";
+"tabs.profile" = "Profile";
+"tabs.trading" = "Trading";
+
+/* Scan */
+"scan_qr_code" = "Scan QR Code";
+"scan_placeholder" = "Point camera at QR code";
+"scanned_code" = "Scanned code";
+
+/* Invest */
+"invest.segmentInvests" = "Invests";
+"invest.segmentTradings" = "Tradings";
+"invest.tradingsComingSoon" = "Tradings coming soon";
+
+"error.accountNotActivated" = "Account is not activated yet";
+
+/* Transfers */
+"transfers.title" = "Transfers";
+"transfers.quickTransfer" = "Quick Transfer";
+"transfers.sendMoney" = "Send Money";
+"transfers.toBankAccount" = "To bank account";
+"transfers.request" = "Request";
+"transfers.fromContact" = "From contact";
+"transfers.recent" = "Recent Recipients";
+"transfers.noRecipients" = "No recipients yet";
+"transfers.noRecipientsSubtitle" = "Your recent transfer recipients will appear here";
+"transfers.internal" = "Internal";
+"transfers.international" = "International";
+
+/* Search */
+"search" = "Search";
+"search.placeholder" = "Start typing to search";
+"search.prompt" = "Search...";
+"search.resultsFor" = "Results for";
+
+/* Notifications */
+"notifications" = "Notifications";
+"notifications.empty" = "No notifications yet";
+
+/* Personal Data */
+"personal_data" = "Personal Data";
+"personal_data_title" = "Fill in your personal data";
+"submit" = "Submit";
+"back_to_login" = "Back to login";
+"invalid_email" = "Invalid email format";
+"invalid_date" = "Invalid date format";
+"invalid_passport" = "Invalid passport format (2 letters + 7 numbers)";
+"select_date" = "Select Date";
+"done" = "Done";
+
+/* Appearance */
+"appearance.title" = "App Mode";
+"appearance.system" = "System";
+"appearance.light" = "Light";
+"appearance.dark" = "Dark";
+
+/* Crypto tab additional */
+"crypto.more" = "All";
+"crypto.historyEmpty" = "No transactions yet";
+"crypto.historyLoading" = "Loading...";
+"crypto.today" = "Today";
+"crypto.yesterday" = "Yesterday";
+"crypto.walletTopUp" = "Wallet Top Up";
+"crypto.transferToTronWallet" = "Transfer to TRON";
+"crypto.transferToCard" = "Transfer to Card";
+"crypto.transferTronToCard" = "TRON → Card";
+"crypto.transferCardToTron" = "Card → TRON";
+"crypto.invest" = "Invest";
+"crypto.trading" = "Trading";
+
+/* Exchange / Swap */
+"exchange.fromLabel" = "From";
+"exchange.selectType" = "Select payment method";
+"exchange.senderWallet" = "TRON Wallet";
+"exchange.senderCard" = "Bank Card";
+"exchange.loading" = "Loading...";
+"exchange.loadingBalance" = "Loading balance...";
+"exchange.balance" = "Balance";
+"exchange.cardNumber" = "Card number";
+"exchange.amount" = "Amount";
+"exchange.enterAmount" = "Enter amount";
+"exchange.expiryDate" = "Expiry date";
+"exchange.receiverWalletAddress" = "TRON wallet address";
+"exchange.walletAddressPlaceholder" = "Enter wallet address";
+"exchange.selectSenderFirst" = "Select payment method first";
+"exchange.continue" = "Continue";
+"exchange.successTitle" = "Transfer submitted";
+"exchange.successDesc" = "Your transfer has been submitted successfully.";
+"exchange.useMyWalletOn" = "Using my wallet";
+"exchange.useMyWalletOff" = "Use my wallet";
+"exchange.invalidAmount" = "Please enter a valid amount";
+"exchange.walletAddressRequired" = "Wallet address is required";
+"exchange.noWallet" = "No TRON wallet found";
+"exchange.transferFailed" = "Transfer failed. Please try again.";
+
+/* Trading Orders */
+"trading.orders.title" = "Orders";
+"trading.orders.history" = "Order History";
+"trading.orders.empty" = "No orders yet";
+"trading.orders.from" = "From";
+"trading.orders.to" = "To";
+"trading.orders.amount" = "Amount";
+"trading.orders.available" = "Available";
+"trading.orders.insufficient_balance" = "Insufficient balance";
+"trading.orders.price" = "Limit Price";
+"trading.orders.place" = "Place Order";
+"trading.orders.direction" = "Order Type";
+"trading.orders.buy" = "Buy";
+"trading.orders.sell" = "Sell";
+"trading.orders.detail.title" = "Order Details";
+"trading.orders.detail.from" = "From";
+"trading.orders.detail.to" = "To";
+"trading.orders.detail.limitPrice" = "Limit Price";
+"trading.orders.detail.resultingAmount" = "Resulting Amount";
+"trading.orders.detail.resultingPrice" = "Resulting Price";
+"trading.orders.detail.createdAt" = "Created";
+"trading.orders.detail.updatedAt" = "Updated";
+"trading.orders.detail.cancelReason" = "Cancel Reason";
+"trading.orders.detail.delete" = "Cancel Order";
+"status_description" = "Status Description";
+
+/* Profile */
+"profile.account" = "Account";
+"profile.support" = "Support";
+"profile.logout" = "Logout";
+"profile.logoutConfirm" = "Are you sure you want to logout?";
+"profile.kycVerification" = "KYC Verification";
+"profile.kycVerified" = "Verified";
+"profile.kycNotVerified" = "Not verified";
+"profile.security" = "Security & Login";
+"profile.securitySubtitle" = "Manage passwords and security";
+"profile.switchAccount" = "Switch Account";
+"profile.switchAccountSubtitle" = "Change to another account";
+"profile.notifications" = "Notifications";
+"profile.notificationsSubtitle" = "Receive app notifications";
+"profile.language" = "Language";
+"profile.languageSubtitle" = "Change app language";
+"profile.faq" = "FAQ";
+"profile.faqSubtitle" = "Frequently asked questions";
+"profile.privacy" = "Privacy Policy";
+"profile.privacySubtitle" = "Read our privacy policy";
+
+/* Common */
+"common.max" = "Max";
+"common.showBalances" = "Show balances";
+"crypto.cvv" = "CVV";
+
+/* Home */
+"home.cashbackPromoPrefix" = "Pay with crypto — get cashback ";

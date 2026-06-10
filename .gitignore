@@ -1,0 +1,35 @@
+# ── Secrets / signing (never commit) ──────────────────────────────
+.env
+*.p8
+*.p12
+*.cer
+*.mobileprovision
+*.keystore
+GoogleService-Info.plist
+secrets.json
+secrets.yaml
+*.xcconfig
+.mcp.json
+
+# ── Xcode / Swift ─────────────────────────────────────────────────
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+Pods/
+Carthage/Build/
+.swiftpm/
+.build/
+*.resolved
+
+# ── macOS / tooling ───────────────────────────────────────────────
+.DS_Store
+*.swp
+node_modules/
+.claude/backups/

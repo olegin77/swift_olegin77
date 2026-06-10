@@ -1,0 +1,295 @@
+/* Language Selection */
+"select_language" = "Выберите язык";
+"continue" = "Продолжить";
+
+/* Onboarding */
+"onboarding_title_1" = "Получай выгоду с каждой оплатой";
+"onboarding_subtitle_1" = "Плати криптовалютой и возвращай до 10% кешбэком на свой счёт.";
+"onboarding_title_2" = "Управляй своими криптофинансами легко";
+"onboarding_subtitle_2" = "Всё — в одном приложении: переводы, баланс, покупки и кешбэк.";
+"onboarding_title_3" = "Получай выгоду с каждой оплатой";
+"onboarding_subtitle_3" = "Плати криптовалютой и возвращай до 10% кешбэком на свой счёт.";
+"get_started" = "Начать";
+"next" = "Далее";
+
+/* Login */
+"welcome_back" = "С возвращением";
+"create_account" = "Создать аккаунт";
+"login_with_phone" = "Войти по номеру телефона";
+"register_with_phone" = "Зарегистрироваться по номеру телефона";
+"phone_number" = "Номер телефона";
+"login" = "Войти";
+"dont_have_account" = "Нет аккаунта? Зарегистрироваться";
+"already_have_account" = "Уже есть аккаунт? Войти";
+"terms_agreement" = "Я согласен с Условиями использования и Политикой конфиденциальности";
+
+/* OTP */
+"enter_otp" = "Введите код";
+"otp_description" = "Мы отправили код подтверждения на ваш номер телефона";
+"resend_code" = "Отправить код повторно";
+
+/* Password */
+"create_password" = "Создайте пароль";
+"enter_password" = "Введите пароль";
+"password_requirements" = "Пароль должен содержать минимум 8 символов";
+"confirm_password" = "Подтвердите пароль";
+
+/* PIN */
+"create_pin" = "Создайте PIN-код";
+"enter_pin" = "Введите PIN-код";
+"confirm_pin" = "Подтвердите PIN-код";
+
+/* Common */
+"error" = "Ошибка";
+"ok" = "ОК";
+"cancel" = "Отмена";
+"common.clear" = "Очистить";
+
+/* Home */
+"home.greetingMorning" = "Доброе утро";
+"home.greetingWelcome" = "С возвращением";
+"home.addCard" = "Добавить карту";
+"home.usdtBalance" = "Баланс USDT";
+"home.myCards" = "Мои карты";
+"home.cardsSection" = "Карты";
+"home.cashback" = "Кэшбэк";
+"home.mobilePayment" = "Мобильная оплата";
+"home.utilities" = "Оплата коммунальных";
+"home.transactionHistory" = "История транзакций";
+"profile.settings" = "Настройки";
+"home.availableBalance" = "Доступный баланс";
+"home.totalBalance" = "Общий баланс";
+"home.cashbackPromo" = "Оплачивай криптовалютой и получай кэшбэк до 10% от суммы оплаты";
+"home.myBalances" = "Мои балансы";
+"home.wallets" = "Кошельки";
+"home.noCards" = "Карты ещё не добавлены";
+"home.noWallets" = "Кошельки ещё не подключены";
+"home.tronWallet" = "TRON Кошелёк";
+"home.addCardOrWallet" = "Добавить карту или кошелёк";
+"home.addCardOrWalletSubtitle" = "Выберите, что хотите добавить";
+"home.forToday" = "за сегодня";
+"home.addCardSubtitle" = "Привяжите банковскую карту для оплаты и вывода";
+"home.addWalletSubtitle" = "Создайте кошелёк для управления активами";
+"home.cardDetails" = "Данные карты";
+"home.cardDetailsSubtitle" = "Введите данные карты для её привязки";
+"home.cardNumber" = "Номер карты";
+"home.cardExpiry" = "Срок действия (месяц и год)";
+"home.cardNumberEmpty" = "Пожалуйста, введите номер карты.";
+"home.cardNumberInvalid" = "Пожалуйста, введите корректный номер карты.";
+"home.cardVendorInvalid" = "Поддерживаются только карты Uzcard и Humo.";
+"home.cardholderName" = "Имя держателя карты";
+"home.cardholderNamePlaceholder" = "Имя на карте";
+"home.cardholderNameEmpty" = "Пожалуйста, введите имя держателя карты.";
+"home.cardExpired" = "Срок действия этой карты истёк.";
+"home.walletType" = "Тип кошелька";
+"home.walletName" = "Название кошелька";
+"home.walletNamePlaceholder" = "Введите название кошелька";
+"home.currency" = "Валюта";
+"home.walletNameEmpty" = "Пожалуйста, введите название кошелька.";
+"home.noCardsSubtitle" = "Добавьте карту для удобной оплаты и вывода средств.";
+"home.noWalletsSubtitle" = "Ваш TRON-кошелёк появится здесь после настройки.";
+"home.addWallet" = "Добавить кошелёк";
+
+/* Fill Card / Replenishment */
+"fill.card.title" = "Пополнение";
+"fill.card.from" = "С карты";
+"fill.card.to" = "На карту";
+"fill.card.balance" = "Баланс";
+"fill.card.select" = "Выбрать карту";
+"fill.card.fromLabel" = "Откуда";
+"fill.card.fromPlaceholder" = "Выберите карту-источник";
+"fill.card.amount" = "Сумма";
+"fill.card.amountPlaceholder" = "Введите сумму";
+"fill.card.commissionNote" = "Без комиссии при переводе между своими картами";
+"fill.card.limitNote" = "Лимит перевода: до 10 000 000 сум в день";
+"fill.card.commission" = "Комиссия";
+"fill.card.totalInfo" = "Итоговая сумма будет списана с вашей карты";
+"fill.card.button" = "Пополнить";
+"fill.card.selectCard" = "Выбрать карту";
+
+/* Card Detail */
+"card.detail.title" = "Моя карта";
+"card.detail.balance" = "Баланс";
+"card.detail.buyUsdt" = "Купить USDT";
+"card.detail.transfer" = "Перевод";
+"card.detail.cardData" = "Данные карты";
+"card.detail.cardDataSubtitle" = "Номер, срок действия и код";
+"card.detail.freeze" = "Заморозка карты";
+"card.detail.freezeOn" = "Включена";
+"card.detail.freezeOff" = "Выключена";
+"card.detail.transactionHistory" = "История операций";
+"card.detail.faq" = "Вопросы и ответы";
+"card.detail.requisites" = "Реквизиты счёта карты";
+"card.detail.deleteCard" = "Удалить карту";
+
+/* Crypto */
+"crypto.exchange" = "Обмен";
+"crypto.buy" = "Купить крипто";
+"crypto.send" = "Отправить";
+"crypto.swap" = "Обмен";
+"crypto.history" = "История транзакций";
+"crypto.quickActions" = "Быстрые действия";
+"crypto.recentTransactions" = "Недавние операции";
+"crypto.noTransactions" = "Нет операций";
+"crypto.noTransactionsSubtitle" = "История операций появится здесь";
+
+/* KYC */
+"kyc.completeToAccess" = "Пройдите KYC для доступа ко всем функциям";
+"kyc.complete" = "Пройдите KYC";
+
+/* Profile */
+"profileScreen.title" = "Профиль";
+
+/* Tabs */
+"tabs.home" = "Главная";
+"tabs.transfers" = "Переводы";
+"tabs.scan" = "Сканер";
+"tabs.crypto" = "Крипто";
+"tabs.profile" = "Профиль";
+"tabs.trading" = "Торговля";
+
+/* Scan */
+"scan_qr_code" = "Сканировать QR-код";
+"scan_placeholder" = "Наведите камеру на QR-код";
+"scanned_code" = "Отсканированный код";
+
+/* Invest */
+"invest.segmentInvests" = "Инвестиции";
+"invest.segmentTradings" = "Трейдинг";
+"invest.tradingsComingSoon" = "Трейдинг скоро появится";
+
+"error.accountNotActivated" = "Аккаунт ещё не активирован";
+
+/* Transfers */
+"transfers.title" = "Вывод";
+"transfers.quickTransfer" = "Быстрый перевод";
+"transfers.sendMoney" = "Отправить";
+"transfers.toBankAccount" = "На банковский счёт";
+"transfers.request" = "Запросить";
+"transfers.fromContact" = "От контакта";
+"transfers.recent" = "Недавние получатели";
+"transfers.noRecipients" = "Нет получателей";
+"transfers.noRecipientsSubtitle" = "Здесь появятся последние получатели переводов";
+"transfers.internal" = "Внутренний";
+"transfers.international" = "Международный";
+
+/* Search */
+"search" = "Поиск";
+"search.placeholder" = "Начните вводить для поиска";
+"search.prompt" = "Поиск...";
+"search.resultsFor" = "Результаты для";
+
+/* Notifications */
+"notifications" = "Уведомления";
+"notifications.empty" = "Нет уведомлений";
+
+/* Personal Data */
+"personal_data" = "Личные данные";
+"personal_data_title" = "Заполните личные данные";
+"submit" = "Отправить";
+"back_to_login" = "Вернуться к входу";
+"invalid_email" = "Неверный формат email";
+"invalid_date" = "Неверный формат даты";
+"invalid_passport" = "Неверный формат паспорта (2 буквы + 7 цифр)";
+"select_date" = "Выберите дату";
+"done" = "Готово";
+
+/* Appearance */
+"appearance.title" = "Режим приложения";
+"appearance.system" = "Системный";
+"appearance.light" = "Светлый";
+"appearance.dark" = "Тёмный";
+
+/* Crypto tab additional */
+"crypto.more" = "Все";
+"crypto.historyEmpty" = "Нет транзакций";
+"crypto.historyLoading" = "Загрузка...";
+"crypto.today" = "Сегодня";
+"crypto.yesterday" = "Вчера";
+"crypto.walletTopUp" = "Пополнение кошелька";
+"crypto.transferToTronWallet" = "Перевод в TRON";
+"crypto.transferToCard" = "Перевод на карту";
+"crypto.transferTronToCard" = "TRON → Карта";
+"crypto.transferCardToTron" = "Карта → TRON";
+"crypto.invest" = "Инвестиции";
+"crypto.trading" = "Трейдинг";
+
+/* Exchange / Swap */
+"exchange.fromLabel" = "Откуда";
+"exchange.selectType" = "Выберите способ оплаты";
+"exchange.senderWallet" = "TRON Кошелёк";
+"exchange.senderCard" = "Банковская карта";
+"exchange.loading" = "Загрузка...";
+"exchange.loadingBalance" = "Загрузка баланса...";
+"exchange.balance" = "Баланс";
+"exchange.cardNumber" = "Номер карты";
+"exchange.amount" = "Сумма";
+"exchange.enterAmount" = "Введите сумму";
+"exchange.expiryDate" = "Срок действия";
+"exchange.receiverWalletAddress" = "TRON адрес кошелька";
+"exchange.walletAddressPlaceholder" = "Введите адрес кошелька";
+"exchange.selectSenderFirst" = "Сначала выберите способ оплаты";
+"exchange.continue" = "Продолжить";
+"exchange.successTitle" = "Перевод отправлен";
+"exchange.successDesc" = "Ваш перевод успешно отправлен.";
+"exchange.useMyWalletOn" = "Использую свой кошелёк";
+"exchange.useMyWalletOff" = "Использовать свой кошелёк";
+"exchange.invalidAmount" = "Введите корректную сумму";
+"exchange.walletAddressRequired" = "Адрес кошелька обязателен";
+"exchange.noWallet" = "TRON кошелёк не найден";
+"exchange.transferFailed" = "Перевод не удался. Попробуйте ещё раз.";
+
+/* Trading Orders */
+"trading.orders.title" = "Ордера";
+"trading.orders.history" = "История ордеров";
+"trading.orders.empty" = "Нет ордеров";
+"trading.orders.from" = "Из";
+"trading.orders.to" = "В";
+"trading.orders.amount" = "Сумма";
+"trading.orders.available" = "Доступно";
+"trading.orders.insufficient_balance" = "Недостаточно средств";
+"trading.orders.price" = "Лимитная цена";
+"trading.orders.place" = "Разместить ордер";
+"trading.orders.direction" = "Тип ордера";
+"trading.orders.buy" = "Купить";
+"trading.orders.sell" = "Продать";
+"trading.orders.detail.title" = "Детали ордера";
+"trading.orders.detail.from" = "Из";
+"trading.orders.detail.to" = "В";
+"trading.orders.detail.limitPrice" = "Лимитная цена";
+"trading.orders.detail.resultingAmount" = "Итоговая сумма";
+"trading.orders.detail.resultingPrice" = "Итоговая цена";
+"trading.orders.detail.createdAt" = "Создан";
+"trading.orders.detail.updatedAt" = "Обновлён";
+"trading.orders.detail.cancelReason" = "Причина отмены";
+"trading.orders.detail.delete" = "Отменить ордер";
+"status_description" = "Описание статуса";
+
+/* Profile */
+"profile.account" = "Аккаунт";
+"profile.support" = "Поддержка";
+"profile.logout" = "Выйти";
+"profile.logoutConfirm" = "Вы уверены, что хотите выйти?";
+"profile.kycVerification" = "KYC верификация";
+"profile.kycVerified" = "Подтверждён";
+"profile.kycNotVerified" = "Не подтверждён";
+"profile.security" = "Безопасность и вход";
+"profile.securitySubtitle" = "Управление паролями и безопасностью";
+"profile.switchAccount" = "Сменить аккаунт";
+"profile.switchAccountSubtitle" = "Переключиться на другой аккаунт";
+"profile.notifications" = "Уведомления";
+"profile.notificationsSubtitle" = "Получать уведомления приложения";
+"profile.language" = "Язык";
+"profile.languageSubtitle" = "Изменить язык приложения";
+"profile.faq" = "FAQ";
+"profile.faqSubtitle" = "Часто задаваемые вопросы";
+"profile.privacy" = "Политика конфиденциальности";
+"profile.privacySubtitle" = "Ознакомьтесь с нашей политикой";
+
+/* Common */
+"common.max" = "Макс";
+"common.showBalances" = "Показать балансы";
+"crypto.cvv" = "CVV";
+
+/* Home */
+"home.cashbackPromoPrefix" = "Плати криптой — получай кэшбэк ";
