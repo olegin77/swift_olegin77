@@ -8,17 +8,21 @@ A live run of the Conductor loop on the real Tezco iOS codebase, kept here as a 
 
 Chosen because the app had 10+ ViewModels and **zero** tests — a real gap.
 
-## The loop (5 agents)
+## The loop (7 tasks, 15 agents, all accepted first try)
 
 | Beat | Role | Model | Outcome |
 |------|------|-------|---------|
-| ① PLAN | orchestrator | **Fable** | read the real ViewModel, decomposed into atomic test tasks with exact acceptance criteria (precise bounds/lengths) |
-| ② EXECUTE | swift-engineer ×2 | **Opus** | wrote idiomatic `@MainActor` XCTest, instantiating the VM and driving `@Published` inputs (no mocks needed for pure logic) |
-| ③ VERIFY | verifier | **Fable** | checked every assertion against the VM's actual implementation; both tasks accepted first try (no bounce) |
+| ① PLAN | orchestrator | **Fable** | read the real ViewModel, decomposed into 7 atomic tasks with exact acceptance criteria (precise bounds/lengths/prefixes) |
+| ② EXECUTE | swift-engineer | **Opus** | wrote idiomatic `@MainActor` XCTest, instantiating the VM and driving `@Published` inputs (no mocks for pure logic) |
+| ③ VERIFY | verifier | **Fable** | checked every assertion against the VM's actual implementation; every task accepted first try, no bounce |
+
+Planned tasks: parsedAmount · isAmountFilled bounds · cleanedCard/length · validateCardNumber via isCardFilled (vendor prefixes 8600/5614/9860) · isExpiryValid date-relative · expiry formatting · wire the `tezco_iosTests` Xcode target.
 
 ## Result
 
-`app/tezco_iosTests/Features/Crypto/BuyCryptoViewModelTests.swift` — 24 tests, including exact boundary coverage of `parsedAmount >= 0.005 && <= 10000` (`0.005`✓ / `0.004`✗ / `10000`✓ / `10000.01`✗ / `10001`✗) and comma-normalization (`1,5` → `1.5`).
+`app/tezco_iosTests/Features/Crypto/` — **48 tests across 2 files** (`BuyCryptoViewModelTests.swift` 42 + `BuyCryptoViewModelExpiryFormattingTests.swift` 6), including exact boundary coverage of `parsedAmount >= 0.005 && <= 10000` (`0.005`✓ / `0.004`✗ / `10000`✓ / `10000.01`✗ / `10001`✗), comma-normalization (`1,5` → `1.5`), strict 16-digit card length, vendor-prefix acceptance, and `%02d/%02d` expiry formatting.
+
+The final task also wired a `tezco_iosTests` target into `project.pbxproj` + a shared scheme. **Caveat:** `.pbxproj` edits cannot be verified without Xcode and are fragile — this build's policy (`Edit(**/*.pbxproj)` denied in `settings.json`) is to wire targets via Xcode/`xcodegen` instead. The pbxproj artifact is intentionally NOT mirrored here.
 
 ## Verifier verdict (`accepted: true`)
 
