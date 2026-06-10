@@ -33,3 +33,7 @@ Carthage/Build/
 *.swp
 node_modules/
 .claude/backups/
+
+# Python bytecode
+__pycache__/
+*.pyc
