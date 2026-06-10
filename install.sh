@@ -10,7 +10,7 @@ set -euo pipefail
 
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 SRC="$REPO_DIR/claude-build"
-DEST="${CLAUDE_HOME:-$HOME/.claude}"
+DEST="${CLAUDE_HOME:-${HOME:-.}/.claude}"
 TS="$(date +%Y%m%d-%H%M%S)"
 BACKUP="$DEST/backups/install-$TS"
 ASSUME_YES=0
@@ -31,6 +31,9 @@ ask() {
 echo
 c "1;35" "📱 swift_olegin77 — iOS Swift Build → $DEST"
 echo
+
+# 0. Sanity: payload present ------------------------------------------------
+[[ -d "$SRC" ]] || { err "Source payload not found: $SRC (run from the repo root)"; exit 1; }
 
 # 1. Prerequisites -----------------------------------------------------------
 info "Checking prerequisites"
@@ -92,14 +95,18 @@ if [[ -f "$REPO_DIR/.env" ]]; then
   set -a; # shellcheck disable=SC1091
   source "$REPO_DIR/.env"; set +a
   python3 - "$REPO_DIR/.mcp.json.example" "$REPO_DIR/app/.mcp.json" <<'PY'
-import json, os, sys
+import json, os, re, sys
 src, dst = sys.argv[1], sys.argv[2]
 raw = open(src).read()
 for k, v in os.environ.items():
     raw = raw.replace("${%s}" % k, v)
-json.loads(raw)  # validate
+left = re.findall(r"\$\{[A-Z_][A-Z0-9_]*\}", raw)
+if left:
+    sys.stderr.write("  ⚠ unexpanded placeholders (key absent from .env): %s\n" % ", ".join(sorted(set(left))))
+json.loads(raw)  # validate JSON
+os.makedirs(os.path.dirname(dst), exist_ok=True)
 open(dst, "w").write(raw)
-print("wrote", dst)
+print("  wrote", dst)
 PY
   ok "app/.mcp.json written (keys from .env). Open the app/ folder with Claude Code to use them."
 else

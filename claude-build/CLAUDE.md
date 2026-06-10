@@ -78,9 +78,9 @@ Communication: **Russian**. Code + identifiers: **English**. UI strings: localiz
 
 ## 5. TEST GATES (G1–G5 — Verifier enforces; Stop hook blocks)
 
-- **G1 build** — `xcodebuild build -scheme <app> -destination 'generic/platform=iOS Simulator'` → 0 errors
+- **G1 build** — `xcodebuild build -scheme <app> -destination 'generic/platform=iOS Simulator' -quiet` → 0 errors
 - **G2 lint** — `swiftlint --strict` → 0 violations · `swiftformat --lint .` clean
-- **G3 unit** — `xcodebuild test ... 'platform=iOS Simulator,name=iPhone 16'` → all green
+- **G3 unit** — `xcodebuild test -scheme <app> -destination 'platform=iOS Simulator,name=iPhone 16' -quiet` → all green
 - **G4 coverage** — Auth / Payments / Balance critical paths ≥ 80%
 - **G5 ui-smoke** — UITests scheme: login → balance → tx history
 
